@@ -10,7 +10,7 @@ export const AuthProvider = ({ children }) => {
 
     // Create axios instance
     const api = useMemo(() => axios.create({
-        baseURL: 'http://localhost:5000/api',
+        baseURL: 'https://ai-resume-analyzer-zqtc.onrender.com/api',
     }), []);
 
     useEffect(() => {
